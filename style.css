@@ -1,0 +1,169 @@
+/* --- Configuración General (Dark Mode) --- */
+body {
+    background-color: #121212; /* Fondo negro */
+    color: #E0E0E0;           /* Texto gris claro */
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header h1 {
+    text-align: center;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+/* --- El contenedor de las tarjetas (Grid) --- */
+#dolar-container {
+    display: grid;
+    /* Esto es lo que hace la magia:
+      Crea columnas que midan al menos 250px. Si no entran,
+      se mueven para abajo (ideal para celulares).
+    */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; /* Espacio entre tarjetas */
+    max-width: 1200px;
+    margin: 20px auto; /* Centra el contenedor */
+}
+
+/* --- Estilo de cada tarjeta (Recuadro) --- */
+.dolar-card {
+    background-color: #1E1E1E; /* Un gris un poco más claro que el fondo */
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease;
+}
+
+.dolar-card:hover {
+    transform: translateY(-5px); /* Pequeño efecto al pasar el mouse */
+}
+
+.dolar-card h2 {
+    margin-top: 0;
+    text-align: center;
+    font-weight: 400;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+.dolar-card .precio {
+    display: flex;
+    justify-content: space-around; /* Reparte el espacio entre Compra y Venta */
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* El número del precio */
+.dolar-card span {
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+/* --- Colores específicos --- */
+.dolar-card.blue h2 {
+    color: #61A5FF; /* Azul para el Blue */
+    border-color: #61A5FF;
+}
+.dolar-card.blue span {
+    color: #61A5FF;
+}
+
+.dolar-card.mep h2 {
+    color: #4CAF50; /* Verde para el MEP */
+    border-color: #4CAF50;
+}
+.dolar-card.mep span {
+    color: #4CAF50;
+}
+
+.dolar-card.ccl h2 {
+    color: #FFC107; /* Ámbar para el CCL */
+    border-color: #FFC107;
+}
+.dolar-card.ccl span {
+    color: #FFC107;
+}
+/* --- Estilo para el mensaje de error --- */
+.error-message {
+    color: #FF6B6B; /* Un color rojo para la alerta */
+    font-size: 1.2rem;
+    text-align: center;
+    grid-column: 1 / -1; /* Ocupa todo el ancho del grid */
+}
+/* --- Estilos para el Conversor --- */
+.converter-box {
+    max-width: 1200px;
+    margin: 30px auto; /* Centrado y con espacio */
+    padding: 25px;
+    background-color: #1E1E1E; /* Mismo color que las tarjetas */
+    border: 1px solid #333;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.converter-box h2 {
+    text-align: center;
+    margin-top: 0;
+    color: #FFFFFF;
+}
+.converter-box p {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #AAAAAA;
+}
+
+.converter-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.converter-inputs input {
+    font-size: 1.1rem;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background-color: #252525;
+    color: #FFFFFF;
+    width: 200px;
+}
+
+.converter-inputs button {
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    background-color: #4CAF50; /* Botón verde (MEP) */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.converter-inputs button:hover {
+    background-color: #5cb860;
+}
+
+.converter-results {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    flex-wrap: wrap; /* Para celulares */
+}
+
+.converter-results p {
+    color: #E0E0E0;
+    font-size: 1.2rem;
+}
+
+.converter-results span {
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+/* Hacemos que los 'span' del resultado tomen los colores que ya definimos */
+#calc-blue { color: #61A5FF; }
+#calc-mep { color: #4CAF50; }

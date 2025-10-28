@@ -1,0 +1,70 @@
+<index html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Muro del Dólar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>DOLAR ARGENTINA</h1>
+    </header>
+
+    <main id="dolar-container">
+
+        <div class="dolar-card">
+            <h2>Dólar Oficial</h2>
+            <div class="precio">
+                <p>Compra: <span id="oficial-compra">$...</span></p>
+                <p>Venta: <span id="oficial-venta">$...</span></p>
+            </div>
+        </div>
+
+        <div class="dolar-card blue">
+            <h2>Dólar Blue</h2>
+            <div class="precio">
+                <p>Compra: <span id="blue-compra">$...</span></p>
+                <p>Venta: <span id="blue-venta">$...</span></p>
+            </div>
+        </div>
+
+        <div class="dolar-card mep">
+            <h2>Dólar MEP (Bolsa)</h2>
+            <div class="precio">
+                <p>Compra: <span id="mep-compra">$...</span></p>
+                <p>Venta: <span id="mep-venta">$...</span></p>
+            </div>
+        </div>
+
+        <div class="dolar-card ccl">
+            <h2>Dólar CCL</h2>
+            <div class="precio">
+                <p>Compra: <span id="ccl-compra">$...</span></p>
+                <p>Venta: <span id="ccl-venta">$...</span></p>
+            </div>
+        </div>
+        
+        <section class="converter-box">
+        <h2>Conversor Rápido</h2>
+        <p>Ingresá un monto en Pesos (ARS) para ver cuánto equivale en Dólares (precio de venta).</p>
+        <div class="converter-inputs">
+            <input type="number" id="ars-input" placeholder="Ej: 50000" min="0">
+            <button id="calc-button">Calcular</button>
+        </div>
+        <div class="converter-results">
+            <p>Blue: <span id="calc-blue">...</span></p>
+            <p>MEP: <span id="calc-mep">...</span></p>
+            <p>Oficial: <span id="calc-oficial">...</span></p>
+        </div>
+    </section>
+
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
