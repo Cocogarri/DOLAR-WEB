@@ -63,8 +63,8 @@ function displayDolarData(dolares) {
     }
 
     if (mep) {
-        updatePrice("blue-compra - 5", blue.compra);
-        updatePrice("blue-venta - 5", blue.venta);
+        updatePrice("blue-compra", blue.compra -5);
+        updatePrice("blue-venta5", blue.venta -5);
     } else {
         updatePrice("blue-compra", null);
         updatePrice("blue-venta", null);
