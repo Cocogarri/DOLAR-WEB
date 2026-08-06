@@ -57,18 +57,15 @@ function displayDolarData(dolares) {
     if (blue) {
         updatePrice("blue-compra", blue.compra);
         updatePrice("blue-venta", blue.venta);
+        updatePrice("blue-cambista-compra", blue.compra -5);
+        updatePrice("blue-cambista.venta", blue.venta -5);
     } else {
         updatePrice("blue-compra", null);
         updatePrice("blue-venta", null);
+        updatePrice("blue-cambista-compra", null);
+        updatePrice("blue-cambista-venta", null);
     }
 
-    if (mep) {
-        updatePrice("mep-compra", mep.compra);
-        updatePrice("mep-venta5", mep.venta);
-    } else {
-        updatePrice("blue-compra", null);
-        updatePrice("blue-venta", null);
-    }
 
     if (ccl) {
         updatePrice("ccl-compra", ccl.compra);
