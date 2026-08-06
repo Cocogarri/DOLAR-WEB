@@ -58,7 +58,7 @@ function displayDolarData(dolares) {
         updatePrice("blue-compra", blue.compra);
         updatePrice("blue-venta", blue.venta);
         updatePrice("blue-cambista-compra", blue.compra -5);
-        updatePrice("blue-cambista.venta", blue.venta -5);
+        updatePrice("blue-cambista-venta", blue.venta -5);
     } else {
         updatePrice("blue-compra", null);
         updatePrice("blue-venta", null);
