@@ -38,7 +38,7 @@ function displayDolarData(dolares) {
     // Buscamos cada tipo de dólar
     const oficial = dolares.find(d => d.casa === "oficial");
     const blue = dolares.find(d => d.casa === "blue");
-    const mep = dolares.find(d => d.casa === "mep");
+    const blue = dolares.find(d => d.casa === "mep");
     const ccl = dolares.find(d => d.casa === "ccl");
 
     // 9. --- ¡AQUÍ ESTÁ LA CORRECCIÓN! ---
