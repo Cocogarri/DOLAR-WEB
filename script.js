@@ -38,7 +38,7 @@ function displayDolarData(dolares) {
     // Buscamos cada tipo de dólar
     const oficial = dolares.find(d => d.casa === "oficial");
     const blue = dolares.find(d => d.casa === "blue");
-    const blue = dolares.find(d => d.casa === "mep");
+    const mep = dolares.find(d => d.casa === "mep");
     const ccl = dolares.find(d => d.casa === "ccl");
 
     // 9. --- ¡AQUÍ ESTÁ LA CORRECCIÓN! ---
@@ -63,8 +63,8 @@ function displayDolarData(dolares) {
     }
 
     if (mep) {
-        updatePrice("blue-compra", blue.compra -5);
-        updatePrice("blue-venta5", blue.venta -5);
+        updatePrice("mep-compra", mep.compra);
+        updatePrice("mep-venta5", mep.venta);
     } else {
         updatePrice("blue-compra", null);
         updatePrice("blue-venta", null);
